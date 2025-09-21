@@ -1,0 +1,6 @@
+source venv/bin/activate
+python src/train_model.py
+python src/predict.py
+python main.py
+
+streamlit run app.py
